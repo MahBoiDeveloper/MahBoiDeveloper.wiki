@@ -15,5 +15,3 @@ magnet-ссылка: `magnet:?xt=urn:btih:A9BF672E5164BB6BA800F7ADA3E232EA0D54E9
 Вставив строчку `irm https://massgrave.dev/get | iex` в вашу powershell, вы сможете скачать и запустить невирусную, на которую не срабатывают антивирусы, программу активации.
 
 ![image](https://github.com/MahBoiDeveloper/MahBoiDeveloper/assets/61310813/a8b33618-a87f-4168-90f0-28ff44fe2118)
-
-
