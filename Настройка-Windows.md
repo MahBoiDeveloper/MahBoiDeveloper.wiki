@@ -1,0 +1,4 @@
+# Установка Windows 10
+Лучшее место, откуда вы можете скачать Windows 10 — это официальный сайт [Microsoft](https://www.microsoft.com/en-us/software-download/windows10). В крайнем случае, можно взять альтернативный перезалив оригинальных образов с [рутрекера](https://rutracker.org/forum/viewtopic.php?t=6518952).
+
+magnet-ссылка: `magnet:?xt=urn:btih:A9BF672E5164BB6BA800F7ADA3E232EA0D54E95D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=Microsoft%20Windows%2010%20IoT%20Enterprise%20LTSC%202021%20%D0%9E%D1%80%D0%B8%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%8B%20%5BRu%5D`
