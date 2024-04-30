@@ -5,6 +5,9 @@ magnet-ссылка: `magnet:?xt=urn:btih:A9BF672E5164BB6BA800F7ADA3E232EA0D54E9
 
 Крайне желательно ставить `Professional (Pro)` / `Enterprise` версии винды, которые содержат полный функционал, например `gpedit.msc`.
 
+# Установка MS Office
+Его вообще скачать можно с сайта [massgrave](https://massgrave.dev/genuine-installation-media). Думаю, у вас не возникнет проблем со скачиванием.
+
 # Активация Windows 10
 Если вас устраивает плашка "Активируйте Windows" и прочие ограничения, которые вводят майки для [неактивированных версий Windows](https://3dnews.ru/1103507/microsoft-edge-zastavit-aktivirovat-windows-11-no-eto-ne-tochno), тогда можете спокойно пропускать этот параграф.
 
@@ -15,3 +18,13 @@ magnet-ссылка: `magnet:?xt=urn:btih:A9BF672E5164BB6BA800F7ADA3E232EA0D54E9
 Вставив строчку `irm https://massgrave.dev/get | iex` в вашу powershell, вы сможете скачать и запустить невирусную, на которую не срабатывают антивирусы, программу активации.
 
 ![image](https://github.com/MahBoiDeveloper/MahBoiDeveloper/assets/61310813/a8b33618-a87f-4168-90f0-28ff44fe2118)
+
+# Активация `gpedit.msc` на бич-версиях Windows
+
+Посмотрите инструкцию на сайте [тут](https://www.itechtics.com/enable-gpedit-windows-10-home/)... Либо запустите от админа `cmd` и выполните 2 строки команд.
+
+```batch
+for %f in ("%SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientTools-Package~*.mum") do (dism /Online /NoRestart /Add-Package:"%f")
+for %f in ("%SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientExtensions-Package~*.mum") do (dism /Online /NoRestart /Add-Package:"%f")
+```
+
