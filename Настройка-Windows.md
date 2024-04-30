@@ -28,3 +28,5 @@ for %f in ("%SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-Client
 for %f in ("%SystemRoot%\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientExtensions-Package~*.mum") do (dism /Online /NoRestart /Add-Package:"%f")
 ```
 
+# Отключение автоматических обновлений Windows
+Набирайте в пуске `gpedit.msc` и нажимайте Enter (если ничего не ищется, посмотрите параграф выше). Далее выбирайте последовательно `Локальный компьютер` → `Конфигурация компьютера` → `Административные шаблоны` → `Компоненты Windows` → `Центр обновления Windows` → `Настройка автоматического обновления` → `2-уведомление о загрузке и автоматическая установка` → `Применить`
