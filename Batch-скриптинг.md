@@ -1,6 +1,9 @@
 # Batch — это база
 Батниками в винде можно сделать всё — удалить файл, так и активировать винду.
 
+# Своппинг оболочек
+В Windows 10 PowerShell и Command Line поддерживается взаимозаменяемость командами `powershell` и `cmd` соответственно.
+
 # Удаление логов, временных файлов, дампов
 Не знаю как вы, но я пользуюсь следующим batch-скриптом для очистки дисков от мусорных файлов
 > [!WARNING]
@@ -46,4 +49,13 @@ echo.
 echo Download latest release
 for /f "tokens=1,* delims=:" %%A in ('curl -ks https://api.github.com/repos/%repo%/releases/latest ^| find "browser_download_url"') do curl -kOL %%B
 pause
+```
+# Git CLI фичи
+Несколько фич гита, которые я выяснил при работе c cli.
+
+```batch
+git remote add <name> <url>        - добавить удалённый репозиторий
+git branch --track <name>/<branch> - текущая ветка будет отслеживать ветку из указанного удалённого репозитория
+git remote show <name>             - посмотреть инфу об удалённой репе, а также узнать отслеживаемые ветки
+git submodule update --remote      - вытаскивание изменений из репы подмодуля в текущую репу
 ```
