@@ -28,3 +28,22 @@ echo.
 
 pause
 ```
+# Скачивание последнего релиза из репозитория на GitHub
+Очень удобный скрипт, крайне рекомендую его применять при CI/CD.
+
+```batch
+@echo off
+:: set repo=Phobos-developers/Phobos
+set repo=Rampastring/WorldAlteringEditor
+echo Check api.github.com availablity
+ping api.github.com
+echo.
+
+echo Lastest version
+for /f "tokens=1,* delims=:" %%A in ('curl -ks https://api.github.com/repos/%repo%/releases/latest ^| find "tag_name"') do echo %%B
+echo.
+
+echo Download latest release
+for /f "tokens=1,* delims=:" %%A in ('curl -ks https://api.github.com/repos/%repo%/releases/latest ^| find "browser_download_url"') do curl -kOL %%B
+pause
+```
