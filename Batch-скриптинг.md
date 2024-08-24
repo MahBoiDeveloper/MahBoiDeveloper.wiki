@@ -69,9 +69,7 @@ $taskname = 'RunAsTI'
 $execute = 'powershell'
 #Запись в раздел реестра, которым владеет TI (предотвращение установки Teams), и вывод whoami в текстовый файл
 $argument = '-ExecutionPolicy Bypass -Noprofile -Command "& {
-    New-ItemProperty -Path HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Communications -Name ConfigureChatAutoInstall -Value 0 -Type Dword -Force | 
-    Tee-Object -FilePath $env:WINDIR\temp\TI.txt
-    whoami | Out-File -FilePath $env:WINDIR\temp\TI.txt -Append 
+    #команды на powershell, которые исполнятся от имени системы
 }"'
 $action = New-ScheduledTaskAction -Execute $execute -Argument $argument
 #Создание задание в планировщике
@@ -84,5 +82,5 @@ $folder = $svc.GetFolder('\')
 $task = $folder.GetTask('RunAsTI')
 $task.RunEx($null, 0, 0, $user)
 #Удаление задания
-#Unregister-ScheduledTask -TaskName $taskname -Confirm:$false
+Unregister-ScheduledTask -TaskName $taskname -Confirm:$false
 ```
